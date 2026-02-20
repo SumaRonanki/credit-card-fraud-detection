@@ -1,0 +1,19 @@
+{
+  "val_pr_auc": 0.6837496374721236,
+  "test_pr_auc": 0.7609960718760541,
+  "threshold": 0.47000000000000003,
+  "confusion_matrix": {
+    "tn": 56174,
+    "fp": 689,
+    "fn": 10,
+    "tp": 89
+  },
+  "cost": 789,
+  "cost_params": {
+    "fp_cost": 1,
+    "fn_cost": 10
+  },
+  "precision_min": 0.1,
+  "n_estimators": 300,
+  "random_state": 42
+}
